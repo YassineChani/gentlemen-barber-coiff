@@ -1,4 +1,4 @@
-# 💈 Gentlemen's Barber Coiff — Site Web Officiel
+
 
 ![Gentlemen's Barber Coiff](https://img.shields.io/badge/Status-Live-gold?style=for-the-badge)
 ![React](https://img.shields.io/badge/React-19-blue?style=for-the-badge&logo=react)

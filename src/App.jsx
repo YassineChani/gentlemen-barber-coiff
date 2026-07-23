@@ -30,7 +30,7 @@ const HOURS = [
   { day: 'Jeudi',    open: 9*60,    close: 19*60 },
   { day: 'Vendredi', open: 9*60,    close: 19*60, pause: [12*60, 14*60] },
   { day: 'Samedi',   open: 9*60,    close: 19*60 },
-  { day: 'Dimanche', open: null,    close: null },
+  { day: 'Dimanche', open: 9*60,    close: 19*60 },
 ]
 
 const GALLERY_PLACEHOLDERS = [
